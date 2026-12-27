@@ -1,5 +1,11 @@
 # TMP Chat Bot
 
+## THIS PROJECT IS NO LONGER MAINTAINED
+
+> I'm archiving TMP Chat Bot and ending support for it. I've lost faith in TruckersMP and grown frustrated with how readily parts of its community accept its shortcomings. I think other ETS2 multiplayer projects deserve far more attention than they get.
+>
+> Thanks to everyone who contributed to the bot or used it. If you'd like to keep developing it, you're welcome to fork this repository and pick up where I left off.
+
 A simple chat bot for **TruckersMP** (ETS2 / ATS).  
 This bot reads your chat log file and can respond with useful commands.  
 It also connects to **OpenRouter API** for AI answers, allowing you to choose from various powerful models.
